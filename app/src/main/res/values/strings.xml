@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">目薬タイマーV1.1</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="colon">:</string>
+    <string name="mitit1">1分START</string>
+    <string name="minit5">5分START</string>
+    <string name="time_up">時間です</string>
+</resources>
